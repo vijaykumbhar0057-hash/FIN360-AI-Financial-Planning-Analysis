@@ -1,0 +1,116 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.0.0/schema.json",
+  "name": "4a6748973725571893e0",
+  "position": {
+    "x": 640.0,
+    "y": 125,
+    "z": 16000,
+    "width": 608.0,
+    "height": 325,
+    "tabOrder": 16000
+  },
+  "visual": {
+    "visualType": "clusteredColumnChart",
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "outlook"
+                    }
+                  },
+                  "Property": "scenario"
+                }
+              },
+              "queryRef": "outlook.scenario",
+              "nativeQueryRef": "scenario"
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "outlook"
+                    }
+                  },
+                  "Property": "M5 FY27 outlook EBITDA"
+                }
+              },
+              "queryRef": "outlook.M5 FY27 outlook EBITDA",
+              "nativeQueryRef": "M5 FY27 outlook EBITDA"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "outlook"
+                    }
+                  },
+                  "Property": "M5 FY27 outlook PAT"
+                }
+              },
+              "queryRef": "outlook.M5 FY27 outlook PAT",
+              "nativeQueryRef": "M5 FY27 outlook PAT"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Column": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "outlook"
+                  }
+                },
+                "Property": "scenario"
+              }
+            },
+            "direction": "Ascending"
+          }
+        ]
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'FY27 EBITDA and PAT outlook | INR cr'"
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "12D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

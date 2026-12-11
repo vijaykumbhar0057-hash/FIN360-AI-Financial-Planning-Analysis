@@ -1,0 +1,12 @@
+SELECT period, revenue, operating_ebitda, pbt, pat FROM history WHERE months=12 ORDER BY period;
+SELECT period, revenue, operating_ebitda, pat FROM budget ORDER BY period;
+SELECT metric, budget_cr, actual_cr, favorable_cr, variance_pct FROM variance ORDER BY favorable_cr;
+SELECT driver, impact_cr FROM bridge ORDER BY impact_cr;
+SELECT scenario, fy27_revenue, fy27_pat, next12_revenue FROM outlook ORDER BY fy27_revenue;
+SELECT period, nutrient_margin, crop_margin, segment_revenue_difference FROM segments ORDER BY period;
+SELECT period, current_ratio, inventory_days, operating_wc, cash_after_capex FROM working_capital ORDER BY period;
+SELECT driver, cash_release_cr FROM wc_actions ORDER BY cash_release_cr DESC;
+SELECT product, contribution_per_hour, volume_effect_inr, price_effect_inr, cost_effect_inr FROM unit_economics ORDER BY contribution_per_hour DESC;
+SELECT selection, cost_cr, saving_cr FROM initiatives ORDER BY saving_cr DESC, cost_cr LIMIT 5;
+SELECT SUM(pv_cr) AS npv_cr FROM capex;
+SELECT status, COUNT(*) AS check_count FROM validation GROUP BY status;

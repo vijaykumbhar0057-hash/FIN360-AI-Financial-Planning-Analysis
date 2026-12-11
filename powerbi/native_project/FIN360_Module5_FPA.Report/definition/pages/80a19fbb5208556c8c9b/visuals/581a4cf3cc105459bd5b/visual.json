@@ -1,0 +1,109 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.0.0/schema.json",
+  "name": "581a4cf3cc105459bd5b",
+  "position": {
+    "x": 20.0,
+    "y": 12,
+    "z": 40000,
+    "width": 1228.0,
+    "height": 688,
+    "tabOrder": 40000
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "sources"
+                    }
+                  },
+                  "Property": "source_id"
+                }
+              },
+              "queryRef": "sources.source_id",
+              "nativeQueryRef": "source_id"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "sources"
+                    }
+                  },
+                  "Property": "description"
+                }
+              },
+              "queryRef": "sources.description",
+              "nativeQueryRef": "description"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "sources"
+                    }
+                  },
+                  "Property": "url"
+                }
+              },
+              "queryRef": "sources.url",
+              "nativeQueryRef": "url"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "sources"
+                    }
+                  },
+                  "Property": "scope"
+                }
+              },
+              "queryRef": "sources.scope",
+              "nativeQueryRef": "scope"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Primary filing source register'"
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "12D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

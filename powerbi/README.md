@@ -1,0 +1,2 @@
+# Native Power BI project
+Open the generated `FIN360_Module5_FPA.pbip` on Windows. The model imports analytical CSVs from the local Module 5 folder. The packaged definitions are prepared, not a PBIX rendered by Power BI. Open, refresh, verify 10 pages, save PBIX, export PDF. Do not publish the raw model or inputs without checking sharing rights. DAX measure names use a unique M5 prefix; structural tests check case-insensitive collisions, projections, positions and page count. See docs/INSTALL.md.

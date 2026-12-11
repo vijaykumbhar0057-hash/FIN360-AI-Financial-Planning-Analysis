@@ -1,0 +1,123 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.0.0/schema.json",
+  "name": "02ea81f1328b5fb5bbb8",
+  "position": {
+    "x": 20.0,
+    "y": 465,
+    "z": 12000,
+    "width": 1228.0,
+    "height": 235,
+    "tabOrder": 12000
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "variance"
+                    }
+                  },
+                  "Property": "metric"
+                }
+              },
+              "queryRef": "variance.metric",
+              "nativeQueryRef": "metric"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "variance"
+                    }
+                  },
+                  "Property": "budget_cr"
+                }
+              },
+              "queryRef": "variance.budget_cr",
+              "nativeQueryRef": "budget_cr"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "variance"
+                    }
+                  },
+                  "Property": "actual_cr"
+                }
+              },
+              "queryRef": "variance.actual_cr",
+              "nativeQueryRef": "actual_cr"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "variance"
+                    }
+                  },
+                  "Property": "favorable_cr"
+                }
+              },
+              "queryRef": "variance.favorable_cr",
+              "nativeQueryRef": "favorable_cr"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "variance"
+                    }
+                  },
+                  "Property": "variance_pct"
+                }
+              },
+              "queryRef": "variance.variance_pct",
+              "nativeQueryRef": "variance_pct"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Actual versus illustrative budget | INR cr'"
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "12D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

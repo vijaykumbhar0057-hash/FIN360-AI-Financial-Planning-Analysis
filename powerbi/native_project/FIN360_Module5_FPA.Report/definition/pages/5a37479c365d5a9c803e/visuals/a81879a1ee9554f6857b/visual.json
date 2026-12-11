@@ -1,0 +1,95 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.0.0/schema.json",
+  "name": "a81879a1ee9554f6857b",
+  "position": {
+    "x": 20.0,
+    "y": 125,
+    "z": 38000,
+    "width": 608.0,
+    "height": 575,
+    "tabOrder": 38000
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "assumptions"
+                    }
+                  },
+                  "Property": "parameter"
+                }
+              },
+              "queryRef": "assumptions.parameter",
+              "nativeQueryRef": "parameter"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "assumptions"
+                    }
+                  },
+                  "Property": "value"
+                }
+              },
+              "queryRef": "assumptions.value",
+              "nativeQueryRef": "value"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "assumptions"
+                    }
+                  },
+                  "Property": "classification"
+                }
+              },
+              "queryRef": "assumptions.classification",
+              "nativeQueryRef": "classification"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Model assumptions | illustrative'"
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "12D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

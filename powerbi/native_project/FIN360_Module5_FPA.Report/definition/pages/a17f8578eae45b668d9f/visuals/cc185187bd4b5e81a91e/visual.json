@@ -1,0 +1,130 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.0.0/schema.json",
+  "name": "cc185187bd4b5e81a91e",
+  "position": {
+    "x": 20.0,
+    "y": 125,
+    "z": 22000,
+    "width": 608.0,
+    "height": 325,
+    "tabOrder": 22000
+  },
+  "visual": {
+    "visualType": "clusteredColumnChart",
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "working_capital"
+                    }
+                  },
+                  "Property": "period"
+                }
+              },
+              "queryRef": "working_capital.period",
+              "nativeQueryRef": "period"
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "working_capital"
+                    }
+                  },
+                  "Property": "M5 Inventory days"
+                }
+              },
+              "queryRef": "working_capital.M5 Inventory days",
+              "nativeQueryRef": "M5 Inventory days"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "working_capital"
+                    }
+                  },
+                  "Property": "M5 Trade receivable days"
+                }
+              },
+              "queryRef": "working_capital.M5 Trade receivable days",
+              "nativeQueryRef": "M5 Trade receivable days"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "working_capital"
+                    }
+                  },
+                  "Property": "M5 Subsidy days proxy"
+                }
+              },
+              "queryRef": "working_capital.M5 Subsidy days proxy",
+              "nativeQueryRef": "M5 Subsidy days proxy"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Column": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "working_capital"
+                  }
+                },
+                "Property": "period"
+              }
+            },
+            "direction": "Ascending"
+          }
+        ]
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Year-end proxy days'"
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "12D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

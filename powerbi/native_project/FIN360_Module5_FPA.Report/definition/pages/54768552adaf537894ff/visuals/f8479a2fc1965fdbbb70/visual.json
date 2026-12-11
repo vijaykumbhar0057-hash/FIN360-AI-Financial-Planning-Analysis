@@ -1,0 +1,116 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.0.0/schema.json",
+  "name": "f8479a2fc1965fdbbb70",
+  "position": {
+    "x": 20.0,
+    "y": 125,
+    "z": 28000,
+    "width": 1228.0,
+    "height": 325,
+    "tabOrder": 28000
+  },
+  "visual": {
+    "visualType": "clusteredColumnChart",
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "unit_economics"
+                    }
+                  },
+                  "Property": "product"
+                }
+              },
+              "queryRef": "unit_economics.product",
+              "nativeQueryRef": "product"
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "unit_economics"
+                    }
+                  },
+                  "Property": "M5 Budget contribution"
+                }
+              },
+              "queryRef": "unit_economics.M5 Budget contribution",
+              "nativeQueryRef": "M5 Budget contribution"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "unit_economics"
+                    }
+                  },
+                  "Property": "M5 Actual contribution"
+                }
+              },
+              "queryRef": "unit_economics.M5 Actual contribution",
+              "nativeQueryRef": "M5 Actual contribution"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Column": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "unit_economics"
+                  }
+                },
+                "Property": "product"
+              }
+            },
+            "direction": "Ascending"
+          }
+        ]
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Budget vs actual contribution | INR'"
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "12D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

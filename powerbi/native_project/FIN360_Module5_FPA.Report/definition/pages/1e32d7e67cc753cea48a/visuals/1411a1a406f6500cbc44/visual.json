@@ -1,0 +1,95 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.0.0/schema.json",
+  "name": "1411a1a406f6500cbc44",
+  "position": {
+    "x": 20.0,
+    "y": 465,
+    "z": 34000,
+    "width": 1228.0,
+    "height": 235,
+    "tabOrder": 34000
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "initiatives"
+                    }
+                  },
+                  "Property": "selection"
+                }
+              },
+              "queryRef": "initiatives.selection",
+              "nativeQueryRef": "selection"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "initiatives"
+                    }
+                  },
+                  "Property": "cost_cr"
+                }
+              },
+              "queryRef": "initiatives.cost_cr",
+              "nativeQueryRef": "cost_cr"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "initiatives"
+                    }
+                  },
+                  "Property": "saving_cr"
+                }
+              },
+              "queryRef": "initiatives.saving_cr",
+              "nativeQueryRef": "saving_cr"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Feasible initiative combinations | INR cr'"
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "12D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

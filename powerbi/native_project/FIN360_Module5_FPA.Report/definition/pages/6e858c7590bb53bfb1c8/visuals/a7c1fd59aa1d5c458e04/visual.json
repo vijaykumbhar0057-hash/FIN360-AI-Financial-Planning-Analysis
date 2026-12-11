@@ -1,0 +1,137 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.0.0/schema.json",
+  "name": "a7c1fd59aa1d5c458e04",
+  "position": {
+    "x": 20.0,
+    "y": 465,
+    "z": 7000,
+    "width": 1228.0,
+    "height": 235,
+    "tabOrder": 7000
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "budget"
+                    }
+                  },
+                  "Property": "period"
+                }
+              },
+              "queryRef": "budget.period",
+              "nativeQueryRef": "period"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "budget"
+                    }
+                  },
+                  "Property": "revenue"
+                }
+              },
+              "queryRef": "budget.revenue",
+              "nativeQueryRef": "revenue"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "budget"
+                    }
+                  },
+                  "Property": "operating_ebitda"
+                }
+              },
+              "queryRef": "budget.operating_ebitda",
+              "nativeQueryRef": "operating_ebitda"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "budget"
+                    }
+                  },
+                  "Property": "pbt"
+                }
+              },
+              "queryRef": "budget.pbt",
+              "nativeQueryRef": "pbt"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "budget"
+                    }
+                  },
+                  "Property": "pat"
+                }
+              },
+              "queryRef": "budget.pat",
+              "nativeQueryRef": "pat"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "budget"
+                    }
+                  },
+                  "Property": "ebitda_margin"
+                }
+              },
+              "queryRef": "budget.ebitda_margin",
+              "nativeQueryRef": "ebitda_margin"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Original FY27 plan | INR cr'"
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "12D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

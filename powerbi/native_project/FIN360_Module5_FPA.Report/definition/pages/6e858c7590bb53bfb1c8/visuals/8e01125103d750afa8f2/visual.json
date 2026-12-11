@@ -1,0 +1,130 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.0.0/schema.json",
+  "name": "8e01125103d750afa8f2",
+  "position": {
+    "x": 20.0,
+    "y": 125,
+    "z": 6000,
+    "width": 1228.0,
+    "height": 325,
+    "tabOrder": 6000
+  },
+  "visual": {
+    "visualType": "clusteredColumnChart",
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "budget"
+                    }
+                  },
+                  "Property": "period"
+                }
+              },
+              "queryRef": "budget.period",
+              "nativeQueryRef": "period"
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "budget"
+                    }
+                  },
+                  "Property": "M5 Budget revenue"
+                }
+              },
+              "queryRef": "budget.M5 Budget revenue",
+              "nativeQueryRef": "M5 Budget revenue"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "budget"
+                    }
+                  },
+                  "Property": "M5 Budget variable proxy"
+                }
+              },
+              "queryRef": "budget.M5 Budget variable proxy",
+              "nativeQueryRef": "M5 Budget variable proxy"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "budget"
+                    }
+                  },
+                  "Property": "M5 Budget fixed proxy"
+                }
+              },
+              "queryRef": "budget.M5 Budget fixed proxy",
+              "nativeQueryRef": "M5 Budget fixed proxy"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Column": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "budget"
+                  }
+                },
+                "Property": "period"
+              }
+            },
+            "direction": "Ascending"
+          }
+        ]
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Budget by half year | INR cr'"
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "12D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

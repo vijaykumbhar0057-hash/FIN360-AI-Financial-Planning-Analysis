@@ -1,0 +1,137 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.0.0/schema.json",
+  "name": "a8f51d30e1c25ec48cac",
+  "position": {
+    "x": 20.0,
+    "y": 465,
+    "z": 24000,
+    "width": 1228.0,
+    "height": 235,
+    "tabOrder": 24000
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "working_capital"
+                    }
+                  },
+                  "Property": "period"
+                }
+              },
+              "queryRef": "working_capital.period",
+              "nativeQueryRef": "period"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "working_capital"
+                    }
+                  },
+                  "Property": "current_ratio"
+                }
+              },
+              "queryRef": "working_capital.current_ratio",
+              "nativeQueryRef": "current_ratio"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "working_capital"
+                    }
+                  },
+                  "Property": "operating_wc"
+                }
+              },
+              "queryRef": "working_capital.operating_wc",
+              "nativeQueryRef": "operating_wc"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "working_capital"
+                    }
+                  },
+                  "Property": "cfo"
+                }
+              },
+              "queryRef": "working_capital.cfo",
+              "nativeQueryRef": "cfo"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "working_capital"
+                    }
+                  },
+                  "Property": "capex"
+                }
+              },
+              "queryRef": "working_capital.capex",
+              "nativeQueryRef": "capex"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "working_capital"
+                    }
+                  },
+                  "Property": "cash_after_capex"
+                }
+              },
+              "queryRef": "working_capital.cash_after_capex",
+              "nativeQueryRef": "cash_after_capex"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Cash and working capital | INR cr'"
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "12D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

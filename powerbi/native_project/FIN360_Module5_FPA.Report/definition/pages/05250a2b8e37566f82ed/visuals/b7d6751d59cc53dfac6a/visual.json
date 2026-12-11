@@ -1,0 +1,137 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.0.0/schema.json",
+  "name": "b7d6751d59cc53dfac6a",
+  "position": {
+    "x": 20.0,
+    "y": 465,
+    "z": 17000,
+    "width": 1228.0,
+    "height": 235,
+    "tabOrder": 17000
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "outlook"
+                    }
+                  },
+                  "Property": "scenario"
+                }
+              },
+              "queryRef": "outlook.scenario",
+              "nativeQueryRef": "scenario"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "outlook"
+                    }
+                  },
+                  "Property": "fy27_revenue"
+                }
+              },
+              "queryRef": "outlook.fy27_revenue",
+              "nativeQueryRef": "fy27_revenue"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "outlook"
+                    }
+                  },
+                  "Property": "fy27_ebitda"
+                }
+              },
+              "queryRef": "outlook.fy27_ebitda",
+              "nativeQueryRef": "fy27_ebitda"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "outlook"
+                    }
+                  },
+                  "Property": "fy27_pat"
+                }
+              },
+              "queryRef": "outlook.fy27_pat",
+              "nativeQueryRef": "fy27_pat"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "outlook"
+                    }
+                  },
+                  "Property": "next12_revenue"
+                }
+              },
+              "queryRef": "outlook.next12_revenue",
+              "nativeQueryRef": "next12_revenue"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "outlook"
+                    }
+                  },
+                  "Property": "next12_ebitda"
+                }
+              },
+              "queryRef": "outlook.next12_ebitda",
+              "nativeQueryRef": "next12_ebitda"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Illustrative FY27 and next 12 months'"
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "12D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

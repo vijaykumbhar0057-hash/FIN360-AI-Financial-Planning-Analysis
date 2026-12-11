@@ -1,0 +1,113 @@
+// Table: segments
+M5 Nutrient segment result = SELECTEDVALUE('segments'[nutrient_result])
+
+// Table: segments
+M5 Crop segment result = SELECTEDVALUE('segments'[crop_result])
+
+// Table: segments
+M5 Nutrient margin = SELECTEDVALUE('segments'[nutrient_margin])
+
+// Table: segments
+M5 Crop margin = SELECTEDVALUE('segments'[crop_margin])
+
+// Table: budget
+M5 Budget revenue = SELECTEDVALUE('budget'[revenue])
+
+// Table: budget
+M5 Budget variable proxy = SELECTEDVALUE('budget'[variable_proxy])
+
+// Table: budget
+M5 Budget fixed proxy = SELECTEDVALUE('budget'[fixed_proxy])
+
+// Table: outlook
+M5 FY27 outlook revenue = SELECTEDVALUE('outlook'[fy27_revenue])
+
+// Table: outlook
+M5 FY27 outlook EBITDA = SELECTEDVALUE('outlook'[fy27_ebitda])
+
+// Table: outlook
+M5 FY27 outlook PAT = SELECTEDVALUE('outlook'[fy27_pat])
+
+// Table: variance
+M5 Favorable variance = SELECTEDVALUE('variance'[favorable_cr])
+
+// Table: bridge
+M5 Bridge impact = SELECTEDVALUE('bridge'[impact_cr])
+
+// Table: working_capital
+M5 Inventory days = SELECTEDVALUE('working_capital'[inventory_days])
+
+// Table: working_capital
+M5 Trade receivable days = SELECTEDVALUE('working_capital'[trade_receivable_days])
+
+// Table: working_capital
+M5 Subsidy days proxy = SELECTEDVALUE('working_capital'[subsidy_days_proxy])
+
+// Table: wc_actions
+M5 Action cash release = SELECTEDVALUE('wc_actions'[cash_release_cr])
+
+// Table: unit_economics
+M5 Budget contribution = SELECTEDVALUE('unit_economics'[budget_cm_inr])
+
+// Table: unit_economics
+M5 Actual contribution = SELECTEDVALUE('unit_economics'[actual_cm_inr])
+
+// Table: cvp
+M5 Total contribution = SELECTEDVALUE('cvp'[contribution_inr])
+
+// Table: cvp
+M5 Break-even sales = SELECTEDVALUE('cvp'[break_even_sales_inr])
+
+// Table: cvp
+M5 Margin of safety = SELECTEDVALUE('cvp'[margin_of_safety])
+
+// Table: capex
+M5 Cash flow = SELECTEDVALUE('capex'[cashflow_cr])
+
+// Table: capex
+M5 Discounted cash flow = SELECTEDVALUE('capex'[pv_cr])
+
+// Table: summary
+M5 FY26 revenue = CALCULATE(MAX('summary'[value]), 'summary'[metric] = "fy26_revenue")
+
+// Table: summary
+M5 FY26 PAT = CALCULATE(MAX('summary'[value]), 'summary'[metric] = "fy26_pat")
+
+// Table: summary
+M5 FY26 growth = CALCULATE(MAX('summary'[value]), 'summary'[metric] = "fy26_growth")
+
+// Table: summary
+M5 FY27 budget revenue = CALCULATE(MAX('summary'[value]), 'summary'[metric] = "fy27_budget_revenue")
+
+// Table: summary
+M5 H1 revenue variance = CALCULATE(MAX('summary'[value]), 'summary'[metric] = "h1_revenue_variance")
+
+// Table: summary
+M5 H1 EBITDA variance = CALCULATE(MAX('summary'[value]), 'summary'[metric] = "h1_ebitda_variance")
+
+// Table: summary
+M5 FY27 base revenue = CALCULATE(MAX('summary'[value]), 'summary'[metric] = "fy27_base_revenue")
+
+// Table: summary
+M5 Next 12m base revenue = CALCULATE(MAX('summary'[value]), 'summary'[metric] = "next12_base_revenue")
+
+// Table: summary
+M5 WC cash release = CALCULATE(MAX('summary'[value]), 'summary'[metric] = "wc_cash_release")
+
+// Table: summary
+M5 Selected savings = CALCULATE(MAX('summary'[value]), 'summary'[metric] = "selected_savings")
+
+// Table: summary
+M5 Investment NPV = CALCULATE(MAX('summary'[value]), 'summary'[metric] = "capex_npv")
+
+// Table: summary
+M5 Capex budget = CALCULATE(MAX('summary'[value]), 'summary'[metric] = "capex_budget")
+
+// Table: validation
+M5 Checks = COUNTROWS('validation')
+
+// Table: validation
+M5 Passed checks = CALCULATE(COUNTROWS('validation'), 'validation'[status] = "PASS")
+
+// Table: validation
+M5 Failed checks = [M5 Checks] - [M5 Passed checks]
